@@ -1,0 +1,17 @@
+__pycache__/
+.vscode/
+.vscode/settings.json
+*.pyc
+.pytest_cache/
+profiler_trace.json
+*.egg-info/
+
+notebooks/
+.ipynb_checkpoints/
+*.bin
+*.safetensors
+
+# Markdown files
+career_strategy.md
+git_commands.md
+P2_progress.md
